@@ -35,6 +35,7 @@ async def check_setup(bot: Bot, cfg: PublisherConfig) -> None:
 
 async def main(cfg: PublisherConfig) -> None:
     cfg.downloads_dir.mkdir(parents=True, exist_ok=True)
+    log.info("made by KRoT55 · github.com/KRoT55")
     bot = Bot(cfg.token)
     try:
         try:

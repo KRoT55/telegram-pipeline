@@ -25,6 +25,7 @@ async def main(cfg: DownloaderConfig) -> None:
     cfg.downloads_dir.mkdir(parents=True, exist_ok=True)
     cleanup_stale(cfg.downloads_dir)
 
+    log.info("made by KRoT55 · github.com/KRoT55")
     log.info(
         "Downloader started. Folder: %s, limit: %s, access: %s",
         cfg.downloads_dir,

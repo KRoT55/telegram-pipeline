@@ -22,7 +22,8 @@ HELP_TEXT = (
     "Send a link (http/https) and I will download the file into the publish folder.\n\n"
     "Supported: direct links to videos/images/documents, and video-host pages "
     "(YouTube, TikTok, VK, Rutube, and others via yt-dlp).\n\n"
-    "/id — show your Telegram ID"
+    "/id — show your Telegram ID\n\n"
+    "made by KRoT55 · github.com/KRoT55"
 )
 
 
